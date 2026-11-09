@@ -6,3 +6,6 @@ __pycache__/
 !.env.example
 .pytest_cache/
 .vscode/
+
+# Local AI models and generated audio
+backend/models/
